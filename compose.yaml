@@ -1,0 +1,11 @@
+name: xuzhe-80-belt-ratio-workbench
+services:
+  frontend:
+    build: .
+    ports:
+      - "127.0.0.1:${FRONTEND_PORT:-18864}:80"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1/health"]
+      interval: 2s
+      timeout: 2s
+      retries: 15
