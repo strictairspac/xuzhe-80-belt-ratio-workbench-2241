@@ -21,6 +21,7 @@
   "scripts": {
     "dev": "vite",
     "check": "vue-tsc --noEmit",
+    "verify:merge": "node --experimental-strip-types scripts/verify-merge.ts",
     "build": "npm run check && vite build",
     "preview": "vite preview"
   },

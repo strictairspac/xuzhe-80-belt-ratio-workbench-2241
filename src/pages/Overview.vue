@@ -16,7 +16,7 @@ const current = computed(() => app.state.runs[0]?.result ?? evaluate(app.state.i
       <div class="hero-copy">
         <span class="hero-kicker">{{ meta.direction }}</span>
         <h1>{{ meta.title.split('·').at(-1) }}</h1><p>{{ meta.intro }}</p>
-        <div class="actions"><RouterLink class="app-link" to="/workbench">{{ meta.modules[2] }} →</RouterLink><RouterLink to="/records">{{ meta.modules[1] }}</RouterLink></div>
+        <div class="actions"><RouterLink class="app-link" to="/workbench">{{ meta.modules[2] }} →</RouterLink><RouterLink to="/records">{{ meta.modules[1] }}</RouterLink><RouterLink class="app-link" to="/merge">{{ meta.modules[4] }} →</RouterLink></div>
       </div>
       <div class="hero-figure"><PlotPanel :plot="current.plot" /></div>
     </section>
